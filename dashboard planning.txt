@@ -1,0 +1,146 @@
+Buisness story :
+
+- The e-commerce platform is facing challenges in delivery performance, customer retention, and revenue concentration.
+
+- A small group of sellers and customers significantly influence business outcomes.
+
+- Delivery delays are a key driver of customer dissatisfaction and reduced repeat purchases.
+
+- Improving operational efficiency and targeting high-value customers can significantly enhance business performance.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Dashboard Structure:
+
+Page 1: Executive Overview
+Show:
+Total Revenue
+Total Orders
+Avg Review Score
+Delay Rate
+
+- The platform demonstrates strong transaction volume but faces challenges in delivery efficiency and customer retention.
+
+- Key performance indicators highlight a trade-off between growth and operational consistency.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Page 2: Delivery Analysis
+Visuals:
+Delay %
+Delay by State
+Delay by Seller
+
+
+- Delivery delays are concentrated among specific regions and sellers, indicating targeted operational inefficiencies.
+
+- Improving logistics in these areas can significantly enhance overall performance.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Page 3: Customer Insights
+Visuals:
+RFM Segments
+Repeat vs New
+Review distribution
+
+- Customer retention is low, with most users making only a single purchase.
+
+- High-value customers contribute disproportionately to revenue, emphasizing the need for targeted engagement strategies.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Page 4: Revenue Insights
+Visuals:
+Revenue trend
+Revenue by segment
+Revenue by category
+
+- Revenue is heavily concentrated among specific customers, categories, and time periods.
+
+- This concentration introduces risk and highlights the need for diversification.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Chart Selection :
+
+
+Insight Type	        Chart
+
+Trend			        Line chart
+Comparison		        Bar chart
+Distribution		    Histogram
+Contribution		    Pie / stacked
+
+- Effective dashboards prioritize clarity and relevance over volume of information.
+
+- Selecting the right visual representation is critical for communicating insights effectively.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+KPI Cards :
+
+Total Revenue
+Total Orders
+Avg Delivery Time
+Avg Rating
+
+- High-level KPIs provide a quick snapshot of business health and guide deeper analysis.
+
+- These metrics serve as entry points for identifying performance issues and opportunities.
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+Insight Layer:
+
+- Combining visualizations with clear written insights enhances understanding and ensures actionable interpretation.
+
+- Data storytelling bridges the gap between analysis and decision-making.
+
+2–3 insights
+Clear language
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+Final Dashboard Flow
+
+User flow:
+
+Overview
+Problem (delivery)
+Impact (customer)
+Result (revenue)
+
+
+- The dashboard presents a cohesive narrative linking operational inefficiencies to customer dissatisfaction and revenue impact.
+
+- This structured flow enables stakeholders to understand not only what is happening but also why it matters and what actions are needed.
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
